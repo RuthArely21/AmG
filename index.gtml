@@ -1,1 +1,87 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Glam</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="AmericanTarjet">
+        <h1 class="American">American Glam</h1>
+    <br><br>
+        <h3>Transforma tu pasión en arte</h3> <!-- Eslogan debajo del título -->
+    </div>
+    <h1>Pagina Principal</h1>
+    <h1>Sección de Cursos destacados</h1>
+    <div class="container">
+        <div class="Ola">
+            <img src="ola.jpg" alt="ola">
+            <button onclick="document.getElementById('modal1').showModal()">Peluquería</button>
+        </div>
+
+        <dialog id="modal1">
+            <h3>Curso de Peluqueria</h3>
+            <h4>En nuestro Curso de Peluquería Profesional, aprenderás técnicas avanzadas de corte, color, estilismo y cuidado capilar. 
+            Te enseñaremos desde los fundamentos básicos hasta las últimas tendencias del mundo de la peluquería, con una formación práctica y teórica de alta calidad.</h4>
+            <p>Costo:<br>Duración:<br>Certificación:</p>
+            <button onclick="document.getElementById('modal1').close()">Cerrar</button>
+        </dialog>
+        <div class="Ola1">
+            <img src="ola.jpg" alt="ola">
+            <button onclick="document.getElementById('modal2').showModal()">Maquillaje</button>
+        </div>
+
+        <dialog id="modal2">
+            <h3>Curso de Maquillaje</h3>
+            <h4>Aprende las técnicas esenciales de maquillaje, desde lo básico hasta looks más avanzados.
+                Descubre cómo resaltar tus rasgos, elegir los productos adecuados y dominar el maquillaje para distintas ocasiones. 
+                Ideal para principiantes y quienes quieren perfeccionar sus habilidades.</h4>
+                <p>Costo:<br>Duración:<br>Certificación:</p>
+            <button onclick="document.getElementById('modal2').close()">Cerrar</button>
+        </dialog>
+
+        <!-- Sección 3: Ola -->
+        <div class="Ola2">
+            <img src="ola.jpg" alt="ola">
+            <button onclick="document.getElementById('modal3').showModal()">Estética</button>
+        </div>
+
+        <dialog id="modal3">
+            <h3>Curso de Estética</h3>
+        <h4>Estética</h4>
+        <p>Costo:<br>Duración:<br>Certificación:</p>    
+            <button onclick="document.getElementById('modal3').close()">Cerrar</button>
+        </dialog>
+    </div>
+    <h1>Galería</h1>
+    <!-- Sección de la calificación con estrellas -->
+    <div class="rating">
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+    </div>
+    <script src="Am/script.js"></script>
+<footer>
+    <div class="footer-container">
+        <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+        </div>
+
+        <div class="footer-info">
+            <p>&copy; 2025 Escuela de Belleza America N Glam. Todos los derechos reservados.</p>
+            <p>Dirección: Cuautepec Centro</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
